@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Sinh Viên</title>
+    <link rel="stylesheet" href="css.css">
+
+    <!--    <style>-->
+<!--        body { font-family: Arial; padding: 20px; }-->
+<!--        input, select { padding: 5px; margin: 5px; }-->
+<!--        table { border-collapse: collapse; width: 100%; margin-top: 15px; }-->
+<!--        th, td { padding: 8px; border: 1px solid black; }-->
+<!--        th { background: #eee; }-->
+<!--        .clickable { cursor: pointer; }-->
+<!--        #detailBox { border: 1px solid black; padding: 10px; margin-top: 20px; background: #f9f9f9; }-->
+<!--    </style>-->
+
+</head>
+<body>
+
+<h2>QUẢN LÝ SINH VIÊN</h2>
+
+<h3>Thêm / Sửa Sinh Viên</h3>
+
+Mã SV: <input id="masv"><br>
+Họ tên: <input id="hoten"><br>
+Ngày sinh: <input id="ngaysinh" type="date"><br>
+Ngày nhập học: <input id="ngaynhaphoc" type="date"><br>
+
+Giới tính:
+<select id="gioitinh">
+    <option>Nam</option>
+    <option>Nữ</option>
+</select><br>
+
+Lớp học: <input id="lophoc"><br>
+
+Trạng thái:
+<select id="trangthai">
+    <option>Còn học</option>
+    <option>Thôi học</option>
+    <option>Nợ môn</option>
+</select><br>
+
+<button onclick="themSinhVien()">Thêm / Cập nhật</button>
+
+<hr>
+
+<h3>Nhập điểm từng môn</h3>
+Mã SV: <input id="d_masv">
+Môn học: <input id="d_mon">
+Điểm: <input id="d_diem" type="number">
+<button onclick="nhapDiem()">Nhập điểm</button>
+
+<hr>
+
+<h3>Lọc & Tìm kiếm</h3>
+
+Tìm theo tên: <input id="searchName">
+<button onclick="timKiem()">Tìm</button>
+<br><br>
+
+Lọc theo mã SV: <input id="f_masv">
+<button onclick="locTheoMa()">Lọc</button>
+<br><br>
+
+
+
+Lọc theo trạng thái:
+<select id="f_trangthai">
+    <option value="">--Tất cả--</option>
+    <option>Còn học</option>
+    <option>Thôi học</option>
+    <option>Nợ môn</option>
+</select>
+<button onclick="locTheoTrangThai()">Lọc</button>
+<br><br>
+
+Lọc theo lớp: <input id="f_lop">
+<button onclick="locTheoLop()">Lọc</button>
+
+<hr>
+
+<h3>Danh sách sinh viên</h3>
+<button onclick="hienThi()">Hiển thị tất cả</button>
+<p>Tổng số sinh viên: <span id="soLuong">0</span></p>
+
+<table>
+    <thead>
+    <tr>
+        <th>Mã SV</th>
+        <th>Họ tên</th>
+        <th>Tuổi</th>
+        <th>Lớp</th>
+        <th>Trạng thái</th>
+        <th>Điểm TB</th>
+        <th>Hành động</th>
+    </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+</table>
+
+<h3>Chi tiết sinh viên</h3>
+<div id="detailBox">→ Bấm vào 1 sinh viên để xem chi tiết</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

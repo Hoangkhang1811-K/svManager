@@ -1,0 +1,103 @@
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    background: #f3f4f6;
+    padding: 20px;
+}
+
+h2, h3 {
+    color: #333;
+    margin-bottom: 10px;
+    border-left: 4px solid #3b82f6;
+    padding-left: 8px;
+}
+
+input, select {
+    padding: 7px 10px;
+    margin: 6px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 220px;
+    outline: none;
+    transition: 0.2s;
+    background: white;
+}
+
+input:focus, select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 4px #3b82f6;
+}
+
+button {
+    padding: 7px 14px;
+    margin: 5px 0;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+hr {
+    margin: 25px 0;
+    border: 0;
+    border-bottom: 1px solid #ddd;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+th {
+    background: #3b82f6;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    background: white;
+}
+
+tr:hover td {
+    background: #f1f5f9;
+}
+
+.clickable {
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.clickable:hover {
+    background: #e0f2fe !important;
+}
+
+#detailBox {
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+    margin-top: 15px;
+}
+
+#soLuong {
+    font-weight: bold;
+    color: #2563eb;
+}
+
